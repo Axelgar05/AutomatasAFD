@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+dist/
+build/
+*.exe
+*.msi
+automatas_graficos/
+Graphviz/
+*.zip
+.idea/
+.vscode/
+.DS_Store
